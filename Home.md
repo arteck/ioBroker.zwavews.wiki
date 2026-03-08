@@ -9,6 +9,7 @@ example:
 
 after install 0.1.0 
 
-<img width="1769" height="892" alt="grafik" src="https://github.com/user-attachments/assets/60f2234f-b10f-492a-94f3-1e8057a56022" />
+<img width="1769" height="892" alt="grafik" src="https://github.com/user-attachments/assets/ed6b3d39-19de-4ab1-80d4-9e2d125dd4b1" />
+
 
 
