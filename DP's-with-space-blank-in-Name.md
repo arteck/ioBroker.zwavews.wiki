@@ -11,3 +11,6 @@ after install 0.1.0
 <img alt="grafik" src="https://github.com/user-attachments/assets/ed6b3d39-19de-4ab1-80d4-9e2d125dd4b1" />
 
 
+You must do this manually for individual data points or delete all nodes. This will be recreated after the adapter is started.
+
+
