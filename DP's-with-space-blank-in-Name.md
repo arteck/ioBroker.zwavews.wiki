@@ -16,6 +16,6 @@ after install 0.1.0
 
 EN: You must do this manually for individual data points or delete all nodes. This will be recreated after the adapter is started. The aliases, scripts, and Visu must then be adjusted.
 
-DE: man kann diese einzel löschen. Besser sit alle nodes löschen diese werden nach adapter start neu generiert. die Aliase, Skripte, Visu müssen dann angepasst werden
+DE: man kann diese einzel lösche oder alle nodes löschen. Diese werden nach adapter start neu generiert. die Aliase, Skripte, Visu müssen dann angepasst werden
 
 
