@@ -1,6 +1,6 @@
 Welcome to the ioBroker.zwavews wiki!
 
-if you have an adapter version < 0.1.0 you must have to delete the DP's wit blank un name
+if you have an adapter version < 0.1.0 you must have to delete the DP's with blank in name
 
 example: 
 
